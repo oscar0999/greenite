@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "greenite",
+  "version": "${version}",
+  "name": "Greenite",
+  "description": "Adds greenite ore, greenite, the poisonous greenite sword and the blue creeper-like blueper.",
+  "authors": [
+    "You"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/greenite/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.greenite.GreeniteMod"
+    ],
+    "client": [
+      "com.example.greenite.client.GreeniteModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

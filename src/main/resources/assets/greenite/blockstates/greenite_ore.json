@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "greenite:block/greenite_ore"
+    }
+  }
+}

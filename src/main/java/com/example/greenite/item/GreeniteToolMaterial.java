@@ -1,0 +1,45 @@
+package com.example.greenite.item;
+
+import net.minecraft.block.Block;
+import net.minecraft.item.ToolMaterial;
+import net.minecraft.item.ToolMaterials;
+import net.minecraft.recipe.Ingredient;
+import net.minecraft.registry.tag.TagKey;
+
+/**
+ * Exactly the same stats as vanilla diamond tools (it simply delegates to
+ * {@link ToolMaterials#DIAMOND}), except that the sword is repaired with greenite.
+ */
+public enum GreeniteToolMaterial implements ToolMaterial {
+	INSTANCE;
+
+	@Override
+	public int getDurability() {
+		return ToolMaterials.DIAMOND.getDurability();
+	}
+
+	@Override
+	public float getMiningSpeedMultiplier() {
+		return ToolMaterials.DIAMOND.getMiningSpeedMultiplier();
+	}
+
+	@Override
+	public float getAttackDamage() {
+		return ToolMaterials.DIAMOND.getAttackDamage();
+	}
+
+	@Override
+	public TagKey<Block> getInverseTag() {
+		return ToolMaterials.DIAMOND.getInverseTag();
+	}
+
+	@Override
+	public int getEnchantability() {
+		return ToolMaterials.DIAMOND.getEnchantability();
+	}
+
+	@Override
+	public Ingredient getRepairIngredient() {
+		return Ingredient.ofItems(ModItems.GREENITE);
+	}
+}
